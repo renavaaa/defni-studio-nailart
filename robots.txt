@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://renavaaa.github.io/defni-studio-nailart/sitemap.xml
+Sitemap: https://defnistudio.my.id/sitemap.xml
